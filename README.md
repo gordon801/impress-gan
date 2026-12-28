@@ -2,6 +2,8 @@
 
 # ImpressGAN: AI-Generated Impressionist Art
 
+**[Try the live demo](https://gordon801.github.io/impress-gan/)**. The page is in `docs/`, and it calls the model on AWS Lambda.
+
 This project involves training a Deep Convolutional Generative Adversarial Network (DCGAN) on a dataset of Impressionist artworks to generate new, creative pieces. This is an implementation of the research paper [Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks](https://arxiv.org/pdf/1511.06434) by Alec Radford, Luke Metz, and Soumith Chintala (ICLR 2016).
 
 This repository contains two key components:
