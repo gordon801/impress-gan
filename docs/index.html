@@ -39,7 +39,7 @@ const image = document.querySelector("img");
 
 button.onclick = async () => {
   button.disabled = true;
-  status.textContent = "Painting... The first request can take a few seconds.";
+  status.textContent = "Loading...";
   try {
     const response = await fetch(API_URL + "generate", { method: "POST" });
     if (!response.ok) throw new Error(response.status);
